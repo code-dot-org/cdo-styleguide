@@ -920,11 +920,6 @@ div#visualizationResizeBar {
   cursor: pointer;
 }
 
-.chooseAssetDropdownOption {
-  color: #0596ce;
-  text-decoration: underline;
-}
-
 *[contenteditable] {
   -webkit-user-select: auto !important;
 }
